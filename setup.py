@@ -24,6 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'overflow_listener = super_saponchik_study_pkg.overflow_listener:main',
+            'even_number_publisher = super_saponchik_study_pkg.even_number_publisher:main',
             'time_printer = super_saponchik_study_pkg.time_printer:main',
         ],
     },
