@@ -18,4 +18,6 @@
     <build_type>ament_python</build_type>
   </export>
   <exec_depend>std_msgs</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
 </package>
