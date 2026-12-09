@@ -25,6 +25,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'turtle_carrot_tf = super_saponchik_study_pkg.turtle_carrot_tf:main',
             'overflow_listener = super_saponchik_study_pkg.overflow_listener:main',
             'even_number_publisher = super_saponchik_study_pkg.even_number_publisher:main',
             'time_printer = super_saponchik_study_pkg.time_printer:main',
